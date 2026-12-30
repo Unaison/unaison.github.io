@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aviso legal y privacidad · Ailen García</title>
+  <meta name="description" content="Aviso legal y política de privacidad de la web de Ailen García Lanchas, psicóloga general sanitaria.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="Ailen García, inicio">
+      <span class="brand-name">Ailen García</span>
+      <img src="img/barca-navy.webp" alt="" class="brand-boat" width="460" height="95">
+    </a>
+    <a class="link" href="index.html">Volver a la web</a>
+  </div>
+</header>
+
+<main class="wrap legal">
+  <h1>Aviso legal y privacidad</h1>
+
+  <section id="aviso">
+    <h2>Aviso legal</h2>
+    <p>La titular de esta web es:</p>
+    <ul>
+      <li>Ailen García Lanchas, Psicóloga General Sanitaria</li>
+      <li>Nº de colegiada GZ03490</li>
+      <li data-cfg="nif" hidden>NIF: <span></span></li>
+      <li>Consultas: Pablo Iglesias Hiribidea, 20100 Errenteria (Gipuzkoa) y Plaza Amárica, 4, 4ºF, 01005 Vitoria-Gasteiz (Álava)</li>
+      <li>WhatsApp: <a class="link" href="https://wa.me/34660468158">660 46 81 58</a></li>
+      <li data-cfg="email" hidden>Email: <span></span></li>
+    </ul>
+    <p>El contenido de esta web es informativo y no sustituye una valoración psicológica. La web no atiende urgencias. En una emergencia, llama al 112. Si tienes pensamientos de suicidio, llama al 024.</p>
+    <p>Los textos, la foto y el logotipo pertenecen a su titular y no pueden reutilizarse sin permiso. Los logotipos de la UPV/EHU y de Avapsi pertenecen a cada entidad y aparecen solo para indicar la formación recibida.</p>
+  </section>
+
+  <section id="privacidad">
+    <h2>Política de privacidad</h2>
+    <h3>Quién trata tus datos</h3>
+    <p>Ailen García Lanchas, con los datos de contacto indicados arriba.</p>
+    <h3>Qué datos y para qué</h3>
+    <p>Los que tú decidas enviarme al escribirme o pedir cita: tu nombre, tu contacto, la consulta y los días que prefieres, y lo que cuentes en el mensaje. Los uso solo para responderte y organizar la cita. No los uso para publicidad.</p>
+    <p>No hace falta que des detalles sobre tu salud en el primer mensaje. Podemos hablarlo en consulta.</p>
+    <h3>Por qué puedo tratarlos</h3>
+    <p>Porque me das tu consentimiento al enviarlos y porque son necesarios para atender tu petición de cita. Puedes retirar el consentimiento cuando quieras.</p>
+    <h3>Cuánto tiempo los guardo</h3>
+    <p>El necesario para atender tu consulta. Si empiezas un proceso terapéutico, te informaré aparte sobre tu historia clínica y sus plazos de conservación.</p>
+    <h3>Quién más interviene</h3>
+    <ul>
+      <li>WhatsApp (Meta), cuando me escribes o pides cita por ese medio.</li>
+      <li data-cfg="web3formsKey" hidden>Web3Forms, que me hace llegar por email los mensajes del formulario.</li>
+      <li data-cfg="calLink" hidden>Cal.com, que gestiona el calendario de reservas.</li>
+      <li>Google Maps, que muestra los mapas de las consultas.</li>
+      <li>GitHub Pages, donde está alojada la web. Puede registrar tu dirección IP por seguridad.</li>
+    </ul>
+    <p>Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, según sus propias políticas de privacidad.</p>
+    <h3>Cookies</h3>
+    <p>Esta web no usa cookies propias ni de analítica. Solo recuerda, mientras tienes la pestaña abierta, que ya has visto la animación de entrada. Los mapas de Google pueden instalar sus propias cookies cuando se cargan.</p>
+    <h3>Tus derechos</h3>
+    <p>Puedes pedirme acceder a tus datos, corregirlos, borrarlos, limitar su uso, oponerte a él o recibir una copia. Escríbeme por cualquiera de los medios de contacto. Si crees que no los he tratado bien, puedes reclamar ante la <a class="link" href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+  </section>
+</main>
+
+<script src="config.js?v=3"></script>
+<script>
+  // Muestra solo los datos que estén rellenados en config.js
+  document.querySelectorAll("[data-cfg]").forEach(function (el) {
+    var v = (window.SITE_CONFIG || {})[el.getAttribute("data-cfg")];
+    if (!v) return;
+    var s = el.querySelector("span");
+    if (s) s.textContent = v;
+    el.hidden = false;
+  });
+</script>
+</body>
+</html>
